@@ -11,13 +11,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ozzybern-spec/israeli-yahrtzeit.git"
+    "url": "git+https://github.com/ozzybern-spec/yahrtzeit.git"
   },
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/ozzybern-spec/israeli-yahrtzeit/issues"
+    "url": "https://github.com/ozzybern-spec/yahrtzeit/issues"
   },
-  "homepage": "https://github.com/ozzybern-spec/israeli-yahrtzeit#readme",
+  "homepage": "https://ozzybern-spec.github.io/yahrtzeit/",
   "devDependencies": {
     "@anthropic-ai/sdk": "0.131.0",
     "@hebcal/hdate": "0.22.8"
